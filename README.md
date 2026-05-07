@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey there, I'm John Ray Abenasa 👋
+# Hey there, I'm John Ray Abenasa 
 
 ### Full-Stack Developer · Philippines 🇵🇭
 
@@ -22,10 +22,10 @@ I specialize in building end-to-end systems: from designing secured and scalable
 
 When I'm not coding, I'm writing about what I've learned and creating solutions for recurring problems.
 
-- 🔭 Currently working on full-stack web applications
-- 🌱 Always learning and improving my craft
-- ☕ Fueled by **∞ black coffee**
-- 📍 Based in the Philippines
+-  Currently working on full-stack web applications
+-  Always learning and improving my craft
+-  Fueled by **∞ black coffee**
+-  Based in the Philippines
 
 ---
 
@@ -65,7 +65,7 @@ When I'm not coding, I'm writing about what I've learned and creating solutions 
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | Description | Stack |
 |--------|-------------|-------|
@@ -77,19 +77,7 @@ When I'm not coding, I'm writing about what I've learned and creating solutions 
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![SketchyXenon's GitHub Stats](https://github-readme-stats.vercel.app/api?username=SketchyXenon&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SketchyXenon&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 📬 Get in Touch
+##  Get in Touch
 
 Whether you have a project in mind, a role to fill, or just want to talk tech — my inbox is always open.
 
@@ -99,6 +87,6 @@ Whether you have a project in mind, a role to fill, or just want to talk tech �
 
 <div align="center">
 
-*© 2026 SketchyXenon · Built with 💛*
+*© 2026 SketchyXenon · Built with coding styles :) *
 
 </div>
