@@ -70,8 +70,6 @@ When I'm not coding, I'm writing about what I've learned and creating solutions 
 | Project | Description | Stack |
 |--------|-------------|-------|
 | [argon-password-hasher](https://github.com/SketchyXenon/argon-password-hasher) | Password hasher using the Argon2id algorithm with LibArgon2 for high-security hashing | Java |
-| [php-crud-app](https://github.com/SketchyXenon/php-crud-app) | CRUD application purely developed using PHP | PHP |
-| [student-record-management-sys](https://github.com/SketchyXenon/student-record-management-sys) | .NET MVC framework for student records with full CRUD functionality | C# |
 | [ctu-danao-event-reg-management-sys](https://github.com/SketchyXenon/ctu-danao-event-reg-management-sys) | ERMS webapp with secure features, production-ready | PHP |
 | [my-portfolio](https://github.com/SketchyXenon/my-portfolio) | My personal portfolio showcasing my work and skills | JavaScript |
 
