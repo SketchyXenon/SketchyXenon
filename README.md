@@ -29,7 +29,7 @@ When I'm not coding, I'm writing about what I've learned and creating solutions 
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 **Frontend**
 
